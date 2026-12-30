@@ -1,0 +1,24 @@
+{
+    "ads":  [
+                {
+                    "subtitle":  "আপনার পছন্দের ডাউনলোড ও ভিডিও কনভার্টার পার্টনার — btspro24.com",
+                    "accent":  "cyan",
+                    "imageUrl":  "",
+                    "badge":  "BTSPRO24.COM",
+                    "buttonText":  "ভিজিট করুন",
+                    "title":  "সর্বশেষ আপডেট, প্রো টুলস ও ফাস্ট সাপোর্টের জন্য ভিজিট করুন",
+                    "url":  "https://btspro24.com"
+                },
+                {
+                    "subtitle":  "দিন / মাস / বছর ও আজীবন প্যাক — btspro24.com",
+                    "accent":  "amber",
+                    "imageUrl":  "",
+                    "badge":  "PRO অফার",
+                    "buttonText":  "বিস্তারিত",
+                    "title":  "বাটন ফোন (240p) ও MP3 কনভার্ট আনলক করতে Pro লাইসেন্স নিন",
+                    "url":  "https://btspro24.com"
+                }
+            ],
+    "rotateSeconds":  9,
+    "enabled":  true
+}
